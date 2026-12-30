@@ -9,7 +9,7 @@ I built it to draw the analysis workflow of a research paper, with a result pict
 ## What it does
 
 - **Boxes, pictures and group frames.** Drop in pictures (drag files onto the canvas or load a whole folder), add text boxes and frames, and resize them from any side or corner.
-- **Arrows.** Drag from a blue dot to another box. Straight, elbow or curved routing, any colour, thickness, dash and arrow head. Arrows can also start or end at a whole group.
+- **Arrows.** Drag from a blue dot to another box. Straight, elbow, curved or free-path routing (drag every corner, add or delete corners), rounded corners, any colour, thickness and dash, and PowerPoint-style arrow heads at either end (arrow, open, stealth, diamond, oval). Arrows can also start or end at a whole group.
 - **Many selections.** Box, free-hand loop, Shift-click, select all arrows, only the arrows leaving or entering a box, or all arrows of the same colour, dash, routing or thickness.
 - **Group and ungroup** (Ctrl+G, Ctrl+Shift+G), bring to front and send to back, copy, cut, paste and duplicate.
 - **Alignment.** Align edges and centres, equal gaps, exact gaps, rows, columns and grids, and alignment guides that snap while you move a box.
